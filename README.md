@@ -6,6 +6,12 @@ Investigo falhas em ambientes Windows, redes e Microsoft 365. Quando uma VPN con
 
 [LinkedIn](https://www.linkedin.com/in/thiago-souza07/) · [E-mail](mailto:ts9590104@gmail.com)
 
+## Projeto em destaque
+
+**[Portfólio de infraestrutura e automação](https://github.com/Tigas011/portfloio#readme)**
+
+No portfólio, descrevo como usei Google Apps Script para levantar permissões de pastas compartilhadas e reunir os resultados em um relatório de auditoria. Também disponibilizo o código do próprio site, feito com Next.js, React e TypeScript.
+
 ## No dia a dia
 
 | Área | O que faço |
