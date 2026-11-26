@@ -1,28 +1,23 @@
-## Olá Prazer Thiago
+# Thiago Souza de Almeida
 
+**Analista de Suporte Técnico N2 na Inside · Guarulhos, SP**
 
-- 🔭 Front-End Developer
-- 📫 Estudando Técnico em Informática
-- 💬 Contate-me no e-mail: ts9590104@gmail.com
-- --------------------- 😄 ---------------------
+Investigo falhas em ambientes Windows, redes e Microsoft 365. Quando uma VPN conecta e o usuário continua sem acesso ao servidor, por exemplo, meu trabalho é descobrir em que ponto o acesso falha e validar a solução com quem abriu o chamado.
 
-<div align="center">
-  <a href="https://github.com/Tigas011">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Tigas011&show_icons=true&theme=gotham&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tigas011&layout=compact&langs_count=7&theme=gotham"/>
-</div>
-<div style="display: inline_block"><br>
-   <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-   <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-   <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-          
-    
-  
-  <br>
-  <br>
-<div>
-  <a href="https://www.instagram.com/tigas_szl/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:ts9590104@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/thiago-souza07/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
- 
+[LinkedIn](https://www.linkedin.com/in/thiago-souza07/) · [E-mail](mailto:ts9590104@gmail.com)
+
+## No dia a dia
+
+| Área | O que faço |
+| --- | --- |
+| Redes e infraestrutura | Diagnóstico de conectividade, VPN e regras de firewall em pfSense. |
+| Microsoft 365 | Investigação de falhas no Outlook, administração de caixas de e-mail no Exchange Online e revisão de acessos no SharePoint. |
+| Windows e PowerShell | Configuração de estações no domínio e uso de scripts para agilizar tarefas de suporte. |
+
+## Projetos de estudo
+
+**[Python no SENAI](https://github.com/Tigas011/Senai_Hermenegildo_Python)**  
+Exercícios de programação que desenvolvi durante as aulas de Python no SENAI.
+
+**[Formulário de login](https://github.com/Tigas011/login-form)**  
+Interface construída com HTML e CSS puro. O repositório inclui o código e uma prévia do formulário.
